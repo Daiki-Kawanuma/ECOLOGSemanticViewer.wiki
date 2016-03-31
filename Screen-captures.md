@@ -43,7 +43,7 @@ This page shows Semantic Link heat map on selected Semantic Link.
 <br>
 <br>
 <br>
-![DetailComparePageSpeed](https://github.com/Daiki-Kawanuma/ECOLOGSemanticViewer/wiki/Images/DetailComparePage_Stack.png)
+![DetailComparePageSpeed](https://github.com/Daiki-Kawanuma/ECOLOGSemanticViewer/wiki/Images/DetailComparePage_Speed.png)
 <br>
 This page compares speed of representative trip on selected Semantic Link.
 <br>
