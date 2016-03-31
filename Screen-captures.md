@@ -1,6 +1,6 @@
 This page shows ECOLOGSemanticViewer screen captures.
 
-![](wiki/Images/MainMapPage.png)
+![](wiki/Images/MainMapPage)
 ![](wiki/Images/MainEnergyPage.png)
 ![](wiki/Images/MainTimePage.png)
 ![](wiki/Images/DetailEnergyPage.png)
